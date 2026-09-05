@@ -179,7 +179,7 @@ class MainWindow(QMainWindow):
 		self.setCentralWidget(self.stack)
 
 		# call fullscreen once, after the window is mapped
-		QTimer.singleShot(50, self.showFullScreen)
+		# QTimer.singleShot(50, self.showFullScreen)
 
 	def show_menu(self):
 		self.stack.setCurrentIndex(1)

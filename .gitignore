@@ -1,0 +1,31 @@
+# Byte-compiled files (Python running speed-up files)
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments (your local dependencies)
+.venv/
+venv/
+ENV/
+env/
+
+# Sensitive configuration files (passwords and API keys)
+.env
+
+# Testing and coverage reports
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Build and distribution files (if making a package)
+build/
+dist/
+*.egg-info/
+
+# IDE and Code Editor settings (VS Code or PyCharm)
+.vscode/
+.idea/
+
+# Operating system files
+.DS_Store
+Thumbs.db

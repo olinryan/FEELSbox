@@ -4,7 +4,7 @@ import sys
 from rgbmatrix import RGBMatrix, RGBMatrixOptions, graphics
 
 # ===== SERIAL PORT CONFIG =====
-SERIAL_PORT = "/dev/ttyS0"
+SERIAL_PORT = "/dev/ttyAMA0"
 BAUDRATE = 9600
 
 # ===== MATRIX SETUP =====
